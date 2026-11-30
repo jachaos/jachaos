@@ -1,8 +1,12 @@
 # Javier Chaos
 
-Tech Lead & Full Stack Developer based in Málaga, Spain. 26 years shipping software in production — from Ryanair's booking engine to compliance platforms for banks and fintechs, where I built the engineering team from 0 to 23 people and am a named inventor on US patents.
+**Hands-on Tech Lead & Software Architect** · .NET, React, Node.js · AI engineering: agentic development, Document AI, computer vision
 
-**Stack:** C# / .NET · React · Blazor · JavaScript · SQL Server · Python · Computer vision (YOLO, OpenCV, TensorRT) · Edge AI · AI-assisted development
+Based in Málaga and Madrid, Spain. 26 years building software products end to end. I co-founded SIMUR, a B2B SaaS for customer due diligence used by banks and fintechs in Europe, the United States, the Caribbean and the Middle East: I took it from the first line of code to enterprise customers, grew engineering from 0 to 23 people, and onboarding a new client went from about three months before SIMUR to about three hours with our latest version. Earlier: the booking system of Ryanair and ecaytrade.com, the Cayman Islands' online marketplace. Co-inventor of four US patents. Bilingual in Spanish and English.
+
+**Stack:** C# / .NET · React · TypeScript/JavaScript · Node.js · Python · Azure · Computer vision (YOLO, OpenCV, TensorRT) · Document AI · Agentic development
+
+**Posts, articles and projects:** [jachaos.github.io](https://jachaos.github.io)
 
 ### Open source
 
@@ -14,4 +18,4 @@ Tech Lead & Full Stack Developer based in Málaga, Spain. 26 years shipping soft
 
 Most of my recent professional work lives in private company and client repositories, so it doesn't show here — happy to talk about it. I write up side projects as technical reports with the numbers, including what failed.
 
-[LinkedIn](https://www.linkedin.com/in/javierchaos/)
+[jachaos.github.io](https://jachaos.github.io) · [LinkedIn](https://www.linkedin.com/in/javierchaos/)

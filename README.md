@@ -1,6 +1,6 @@
 # Javier Chaos
 
-**Hands-on Tech Lead & Software Architect** · .NET, React, Node.js · AI engineering: agentic development, Document AI, computer vision
+**Hands-on Tech Lead, Software Architect & Product Engineer** · .NET, React, Node.js · AI engineering: agentic development, Document AI, computer vision
 
 Based in Málaga and Madrid, Spain. 26 years building software products end to end. I co-founded SIMUR, a B2B SaaS for customer due diligence used by banks and fintechs in Europe, the United States, the Caribbean and the Middle East: I took it from the first line of code to enterprise customers, grew engineering from 0 to 23 people, and onboarding a new client went from about three months before SIMUR to about three hours with our latest version. Earlier: the booking system of Ryanair and ecaytrade.com, the Cayman Islands' online marketplace. Co-inventor of four US patents. Bilingual in Spanish and English.
 
